@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { AdvisorProfile } from '../data/advisors';
+import { withBase } from '../utils/assetUrl';
 
 interface AdvisorAvatarProps {
   advisor: AdvisorProfile;
@@ -140,7 +141,7 @@ export function AdvisorAvatar({
         className={`relative overflow-hidden bg-[#f3d6e2] ${className}`}
       >
         <img
-          src={advisor.photo}
+          src={withBase(advisor.photo)}
           alt={`${advisor.name} - ${advisor.role}`}
           referrerPolicy="no-referrer"
           loading={advisor.id <= 4 ? 'eager' : 'lazy'}

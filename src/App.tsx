@@ -21,6 +21,7 @@ import { LiveCallModal } from './components/LiveCallModal';
 import { WhatsAppChatModal } from './components/WhatsAppChatModal';
 import { PWAInstallButton } from './components/PWAInstallButton';
 import { OfflineIndicator } from './components/OfflineIndicator';
+import { withBase } from './utils/assetUrl';
 
 const STORAGE_KEY = 'pchd_unlocked_profiles_v1';
 
@@ -153,7 +154,7 @@ export default function App() {
       <section className="relative w-full overflow-hidden bg-[#551138]">
         {!heroImageFailed && (
           <img
-            src={HERO_BANNER_IMAGE}
+            src={withBase(HERO_BANNER_IMAGE)}
             alt="Mobile Call Help Center banner"
             referrerPolicy="no-referrer"
             onError={() => setHeroImageFailed(true)}

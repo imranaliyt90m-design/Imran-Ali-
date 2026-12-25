@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Download, MoreVertical, Share, Smartphone, X } from 'lucide-react';
 import { usePWAInstall } from '../hooks/usePWAInstall';
+import { withBase } from '../utils/assetUrl';
 
 export function PWAInstallButton() {
   const { isInstallable, isInstalled, isIOS, install } = usePWAInstall();
@@ -45,7 +46,7 @@ export function PWAInstallButton() {
             <div className="bg-gradient-to-r from-[#8e1554] via-[#df086a] to-[#ff6a00] text-white px-5 py-4 flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <img
-                  src="/pwa-192x192.png"
+                  src={withBase('/pwa-192x192.png')}
                   alt="Call Help icon"
                   className="w-10 h-10 rounded-xl shadow-sm"
                 />

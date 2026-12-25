@@ -17,6 +17,7 @@ import {
   type AdvisorProfile,
 } from '../data/advisors';
 import { AdvisorAvatar } from './AdvisorAvatar';
+import { withBase } from '../utils/assetUrl';
 
 export type UnlockMode =
   | { type: 'all' }
@@ -266,7 +267,7 @@ export function UnlockModal({
                   {!qrFailed ? (
                     <div className="mx-auto w-[196px] h-[196px] sm:w-[210px] sm:h-[210px] rounded-2xl overflow-hidden bg-white shadow-sm border border-[#e2e8f0] p-1">
                       <img
-                        src={UPI_PAYMENT.qrImage}
+                        src={withBase(UPI_PAYMENT.qrImage)}
                         alt={`UPI QR Code for ${UPI_PAYMENT.id}`}
                         referrerPolicy="no-referrer"
                         onError={() => setQrFailed(true)}
