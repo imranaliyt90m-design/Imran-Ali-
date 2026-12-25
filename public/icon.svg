@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Mobile Call Help Center">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8e1554" />
+      <stop offset="52%" stop-color="#df086a" />
+      <stop offset="100%" stop-color="#ff6a00" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="154" fill="#ffffff" fill-opacity="0.16" />
+  <path
+    d="M326 300c-12 0-24-2-35-6-5-2-11-1-15 3l-22 18c-25-13-45-33-58-58l18-22c4-4 5-10 3-15-4-11-6-23-6-35 0-8-7-15-15-15h-36c-8 0-16 6-16 15 0 84 68 152 152 152 9 0 15-8 15-16v-36c0-8-7-15-15-15Z"
+    transform="translate(8 -12) scale(1.02)"
+    fill="#ffffff"
+  />
+  <path
+    d="M306 184a54 54 0 0 1 38 38"
+    fill="none"
+    stroke="#ffe24d"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+  <path
+    d="M308 148a90 90 0 0 1 72 72"
+    fill="none"
+    stroke="#ffe24d"
+    stroke-width="16"
+    stroke-linecap="round"
+    opacity="0.85"
+  />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Premium Calling Help Directory",
+  "description": "Friendly advisors offering quick support and clear guidance across 30 calling help profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
